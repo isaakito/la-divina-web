@@ -7,7 +7,7 @@ Sitio web corporativo para **La Divina Bar & Botanero**, un restaurante/bar. Dis
 ## Demo
 
 Sitio estático: puedes abrir `index.html` directamente en el navegador.
-También está publicado con GitHub Pages: `https://<usuario>.github.io/la-divina-web/`
+También está publicado con GitHub Pages: https://isaakito.github.io/la-divina-web/
 
 ## Características
 
