@@ -51,5 +51,5 @@ python -m http.server 8000
 ## Autor
 
 **Isaac Aparicio Bravo** — Estudiante de Ingeniería en Ciencias de la Computación.
-- Email: isaacapariciobravo33@gmail.com
+- GitHub: [@isaakito](https://github.com/isaakito)
 - 
