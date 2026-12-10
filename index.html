@@ -1,0 +1,292 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La Divina · Bar & Botanero</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="nav">
+  <div class="nav__inner">
+    <a href="#inicio" class="nav__logo"><img src="logo.png" alt="La Divina" class="nav__logo-img"></a>
+    <nav class="nav__links">
+      <a href="menu.html">Menú</a>
+      <a href="#galeria">Galería</a>
+      <a href="#estadisticas">Estadísticas</a>
+      <a href="#ubicacion">Ubicación</a>
+      <a href="#comunidad">Comunidad</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <a class="btn btn--gold nav__cta" href="#contacto">Reservar Mesa</a>
+    <button class="nav__burger" id="burger" aria-label="Abrir menú">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+  </div>
+  <div class="nav__mobile" id="mobileMenu">
+    <a href="menu.html">Menú</a>
+    <a href="#galeria">Galería</a>
+    <a href="#estadisticas">Estadísticas</a>
+    <a href="#ubicacion">Ubicación</a>
+    <a href="#comunidad">Comunidad</a>
+    <a href="#contacto">Contacto</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero__bg"></div>
+  <div class="hero__halo"></div>
+  <div class="hero__content">
+    <p class="hero__eyebrow">Terraza · Bar · Snacks</p>
+    <img src="logo.png" alt="La Divina" class="hero__logo">
+    <h1 class="hero__title">Tu refugio para <em>celebrar</em></h1>
+    <div class="hero__rule"></div>
+    <div class="hero__actions">
+      <a class="btn btn--gold" href="#contacto">Reservar Mesa</a>
+    </div>
+  </div>
+  <a href="#galeria" class="hero__scroll">Descubrir <i class="fa-solid fa-chevron-down"></i></a>
+</section>
+
+<!-- MARQUESINA -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>Terraza &amp; Snacks</span><span class="dot">·</span><span>Hasta el amanecer</span><span class="dot">·</span><span>Reserve su mesa</span><span class="dot">·</span><span>Celebraciones que lo merecen</span><span class="dot">·</span>
+    <span>Terraza &amp; Snacks</span><span class="dot">·</span><span>Hasta el amanecer</span><span class="dot">·</span><span>Reserve su mesa</span><span class="dot">·</span><span>Celebraciones que lo merecen</span><span class="dot">·</span>
+  </div>
+</div>
+
+<!-- CARRUSEL DE IMÁGENES estilo Marquesina -->
+<section class="carousel" aria-label="Carrusel de imágenes La Divina">
+  <div class="carousel__track">
+    <div class="carousel__item c1" aria-hidden="true"></div>
+    <div class="carousel__item c2" aria-hidden="true"></div>
+    <div class="carousel__item c3" aria-hidden="true"></div>
+    <div class="carousel__item c4" aria-hidden="true"></div>
+    <div class="carousel__item c5" aria-hidden="true"></div>
+    <div class="carousel__item c6" aria-hidden="true"></div>
+    <div class="carousel__item c7" aria-hidden="true"></div>
+    <div class="carousel__item c8" aria-hidden="true"></div>
+    <div class="carousel__item c1" aria-hidden="true"></div>
+    <div class="carousel__item c2" aria-hidden="true"></div>
+    <div class="carousel__item c3" aria-hidden="true"></div>
+    <div class="carousel__item c4" aria-hidden="true"></div>
+    <div class="carousel__item c5" aria-hidden="true"></div>
+    <div class="carousel__item c6" aria-hidden="true"></div>
+    <div class="carousel__item c7" aria-hidden="true"></div>
+    <div class="carousel__item c8" aria-hidden="true"></div>
+  </div>
+</section>
+
+<!-- GALERÍA MOMENTOS DIVINOS -->
+<section class="section" id="galeria">
+  <div class="section__head">
+    <span class="num">01</span>
+    <div class="txt">
+      <p class="eyebrow">Galería</p>
+      <h2>Galería <em>MOMENTOS DIVINOS</em></h2>
+    </div>
+  </div>
+  <div class="galeria">
+    <div class="galeria__item g1"></div>
+    <div class="galeria__item g2"></div>
+    <div class="galeria__item g3"></div>
+    <div class="galeria__item g4"></div>
+    <div class="galeria__item g5"></div>
+    <div class="galeria__item g6"></div>
+  </div>
+</section>
+
+<!-- ESTADÍSTICAS -->
+<section class="section section--dark stats" id="estadisticas">
+  <div class="croquis reveal">
+    <div class="croquis__header">
+      <span class="croquis__eyebrow">Lo que nos respalda</span>
+      <span class="croquis__logo">DIVINA</span>
+    </div>
+    <div class="croquis__hline"></div>
+    <div class="croquis__map">
+      <div class="croquis__spine" aria-hidden="true"></div>
+      <div class="croquis__nodes">
+        <div class="croquis__node">
+          <div class="croquis__dot croquis__dot--star"><i class="fa-solid fa-star"></i></div>
+          <div class="croquis__connector" aria-hidden="true"></div>
+          <div class="croquis__info">
+            <span class="croquis__value">4.8 <small>/ 5</small></span>
+            <span class="croquis__label">VALORACIÓN</span>
+          </div>
+        </div>
+        <div class="croquis__node">
+          <div class="croquis__dot"></div>
+          <div class="croquis__connector" aria-hidden="true"></div>
+          <div class="croquis__info">
+            <span class="croquis__value">12,500+</span>
+            <span class="croquis__label">CLIENTES<br>SATISFECHOS</span>
+          </div>
+        </div>
+        <div class="croquis__node">
+          <div class="croquis__dot croquis__dot--star"><i class="fa-regular fa-clock"></i></div>
+          <div class="croquis__connector" aria-hidden="true"></div>
+          <div class="croquis__info">
+            <span class="croquis__value">2:00 <small>AM</small></span>
+            <span class="croquis__label">HASTA EL<br>AMANECER</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="croquis__hline"></div>
+    <p class="croquis__frase">“Una noche. Una mesa. Una historia.”</p>
+  </div>
+</section>
+
+<!-- UBICACIÓN -->
+<section class="section" id="ubicacion">
+  <div class="section__head">
+    <span class="num">03</span>
+    <div class="txt">
+      <p class="eyebrow">Encuéntranos</p>
+      <h2>Llega a<br>La <em>Divina</em></h2>
+    </div>
+  </div>
+  <div class="mapa">
+    <div class="mapa__embed">
+      <iframe
+        src="https://maps.google.com/maps?q=19.0355284%2C-98.1860438&amp;z=17&amp;output=embed"
+        title="Mapa de La Divina en Centro Comercial Plaza Finanzas Ecológico"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        allowfullscreen>
+      </iframe>
+    </div>
+    <div class="mapa__info">
+      <div>
+        <h4>Dirección</h4>
+        <p><a href="https://maps.app.goo.gl/k4DdUbjSoVhQ3yJ89" target="_blank" rel="noopener noreferrer">Centro Comercial Plaza Finanzas Ecológico<br>Puebla, Puebla</a></p>
+      </div>
+      <div>
+        <h4>Horarios</h4>
+        <p>Lunes – Sábado<br>11:00 AM – 2:00 AM</p>
+      </div>
+      <div>
+        <h4>Reservas</h4>
+        <p>221 421 9941<br><a href="https://wa.me/522214219941" target="_blank" rel="noopener noreferrer">WhatsApp directo</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMUNIDAD / REDES SOCIALES -->
+<section class="section section--dark comunidad" id="comunidad">
+  <div class="section__head">
+    <span class="num">04</span>
+    <div class="txt">
+      <p class="eyebrow">Síguenos</p>
+      <h2>Únete a nuestra <em>comunidad</em></h2>
+    </div>
+  </div>
+  <p class="comunidad__sub">Sé parte de las noches que todos comentan. Síguenos y no te pierdas ningún momento divino.</p>
+  <div class="comunidad__grid">
+    <a href="https://www.instagram.com/divina_20251?utm_source=qr&amp;stkn=YXV5d2EyMjN0bnF5" class="comunidad__card" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+      <span class="comunidad__icon"><i class="fa-brands fa-instagram"></i></span>
+      <span class="comunidad__name">Instagram</span>
+      <span class="comunidad__handle">@ladivina.mx</span>
+      <span class="comunidad__cta">Seguir <i class="fa-solid fa-arrow-right"></i></span>
+    </a>
+    <a href="https://www.facebook.com/share/1CJEupVAyJ/" class="comunidad__card" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+      <span class="comunidad__icon"><i class="fa-brands fa-facebook-f"></i></span>
+      <span class="comunidad__name">Facebook</span>
+      <span class="comunidad__handle">La Divina Bar</span>
+      <span class="comunidad__cta">Seguir <i class="fa-solid fa-arrow-right"></i></span>
+    </a>
+    <a href="#" class="comunidad__card" aria-label="TikTok">
+      <span class="comunidad__icon"><i class="fa-brands fa-tiktok"></i></span>
+      <span class="comunidad__name">TikTok</span>
+      <span class="comunidad__handle">@ladivina</span>
+      <span class="comunidad__cta">Seguir <i class="fa-solid fa-arrow-right"></i></span>
+    </a>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="section" id="contacto">
+  <div class="section__head">
+    <span class="num">05</span>
+    <div class="txt">
+      <p class="eyebrow">Contacto</p>
+      <h2>Reserve su<br><em>mesa</em></h2>
+    </div>
+  </div>
+  <div class="contacto">
+    <form class="contacto__form" id="reservaForm">
+      <div class="campo">
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" placeholder="Tu nombre" required>
+      </div>
+      <div class="campo">
+        <label for="tel">WhatsApp</label>
+        <input type="tel" id="tel" placeholder="+52" required>
+      </div>
+      <div class="campo">
+        <label for="fecha">Fecha</label>
+        <input type="date" id="fecha" required>
+      </div>
+      <div class="campo">
+        <label for="personas">Personas</label>
+        <select id="personas">
+          <option>2–4</option>
+          <option>5–10</option>
+          <option>10–20</option>
+          <option>20+</option>
+        </select>
+      </div>
+      <div class="campo campo--full">
+        <label for="ocasion">Ocasión</label>
+        <input type="text" id="ocasion" placeholder="Cumpleaños, compromiso, fiesta...">
+      </div>
+      <button type="submit" class="btn btn--gold campo--full">Solicitar por WhatsApp</button>
+    </form>
+    <div class="contacto__alt">
+      <p>O escríbenos directo:</p>
+      <a class="btn btn--whatsapp" href="https://wa.me/522214219941" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> 221 421 9941</a>
+      <a class="btn btn--outline" href="https://www.instagram.com/divina_20251?utm_source=qr&amp;stkn=YXV5d2EyMjN0bnF5" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i> @ladivina</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer__inner">
+    <p class="footer__logo"><img src="logo.png" alt="La Divina" class="footer__logo-img"></p>
+    <p>Terraza · Bar · Snacks</p>
+    <div class="footer__socials">
+      <a href="https://www.instagram.com/divina_20251?utm_source=qr&amp;stkn=YXV5d2EyMjN0bnF5" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+      <a href="https://wa.me/522214219941" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i></a>
+      <a href="https://www.facebook.com/share/1CJEupVAyJ/" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook-f"></i></a>
+    </div>
+    <p class="footer__copy">© 2026 La Divina. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<!-- FLOTANTES: MENÚ + WHATSAPP -->
+<div class="floating-actions">
+  <a href="menu.html" class="menu-float-btn" aria-label="Ver menú"><i class="fa-solid fa-utensils"></i> Menú</a>
+  <a class="wa-btn wa-btn--static" href="https://wa.me/522214219941" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+</div>
+
+<!-- LIGHTBOX CARRUSEL -->
+<div id="lightbox" class="lightbox" aria-hidden="true">
+  <button class="lightbox__close" aria-label="Cerrar">&times;</button>
+  <img class="lightbox__img" src="" alt="Imagen ampliada">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

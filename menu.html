@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menú · La Divina Bar & Botanero</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="nav scrolled">
+  <div class="nav__inner">
+    <a href="index.html" class="nav__logo"><img src="logo.png" alt="La Divina" class="nav__logo-img"></a>
+    <nav class="nav__links">
+      <a href="menu.html" style="color: var(--dorado);">Menú</a>
+      <a href="index.html#galeria">Galería</a>
+      <a href="index.html#estadisticas">Estadísticas</a>
+      <a href="index.html#ubicacion">Ubicación</a>
+      <a href="index.html#comunidad">Comunidad</a>
+      <a href="index.html#contacto">Contacto</a>
+    </nav>
+    <a class="btn btn--gold nav__cta" href="index.html#contacto">Reservar Mesa</a>
+    <button class="nav__burger" id="burger" aria-label="Abrir menú">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+  </div>
+  <div class="nav__mobile" id="mobileMenu">
+    <a href="menu.html">Menú</a>
+    <a href="index.html#galeria">Galería</a>
+    <a href="index.html#estadisticas">Estadísticas</a>
+    <a href="index.html#ubicacion">Ubicación</a>
+    <a href="index.html#comunidad">Comunidad</a>
+    <a href="index.html#contacto">Contacto</a>
+  </div>
+</header>
+
+<!-- MENÚ / CARTA -->
+<section class="section section--dark" id="menu" style="padding-top: 8rem;">
+  <div class="section__head">
+    <span class="num">01</span>
+    <div class="txt">
+      <p class="eyebrow">Nuestra Carta</p>
+      <h2>Refrescos, tarros<br>y <em>botellas</em></h2>
+    </div>
+  </div>
+
+  <div class="promos">
+    <h3 class="carta__cat">Promos de la Semana</h3>
+    <div class="promos__list">
+      <div class="promo"><span class="promo__d">Lunes</span><span class="promo__name">Black and White</span><span class="dots"></span><span class="promo__p">$450</span></div>
+      <div class="promo"><span class="promo__d">Martes</span><span class="promo__name">Torres 5</span><span class="dots"></span><span class="promo__p">$450</span></div>
+      <div class="promo"><span class="promo__d">Miércoles</span><span class="promo__name">Bacardí Blanco</span><span class="dots"></span><span class="promo__p">$450</span></div>
+      <div class="promo"><span class="promo__d">Jueves</span><span class="promo__name">Campo Azul</span><span class="dots"></span><span class="promo__p">$450</span></div>
+    </div>
+  </div>
+
+  <div class="carta">
+    <div class="carta__col">
+      <h3 class="carta__cat">Refrescos</h3>
+      <ul class="carta__items">
+        <li><span class="name">Coca-Cola</span><span class="dots"></span><strong class="price">$30</strong></li>
+        <li><span class="name">Squirt</span><span class="dots"></span><strong class="price">$30</strong></li>
+        <li><span class="name">Agua mineral</span><span class="dots"></span><strong class="price">$25</strong></li>
+        <li><span class="name">Fanta</span><span class="dots"></span><strong class="price">$25</strong></li>
+        <li><span class="name">Manzanita</span><span class="dots"></span><strong class="price">$25</strong></li>
+        <li><span class="name">Sprite</span><span class="dots"></span><strong class="price">$25</strong></li>
+      </ul>
+
+      <h3 class="carta__cat">Tarros Preparados</h3>
+      <ul class="carta__items">
+        <li><span class="name">Tarro con sal y limón</span><span class="dots"></span><strong class="price">$10</strong></li>
+        <li><span class="name">Tarro con salsas</span><span class="dots"></span><strong class="price">$15</strong></li>
+        <li><span class="name">Tarro con clamato</span><span class="dots"></span><strong class="price">$25</strong></li>
+        <li><span class="name">Vaso michelado 1L</span><span class="dots"></span><strong class="price">$30</strong></li>
+        <li><span class="name">Copa con mariscos — camarón con ostiones</span><span class="dots"></span><strong class="price">$75</strong></li>
+      </ul>
+
+      <h3 class="carta__cat">Vinos, Espumosos y Licores</h3>
+      <div class="carta__sub">Copa</div>
+      <ul class="carta__items">
+        <li><span class="name">Baileys Irish Cream</span><span class="dots"></span><strong class="price">$90</strong></li>
+        <li><span class="name">Licor 43</span><span class="dots"></span><strong class="price">$90</strong></li>
+        <li><span class="name">Anís Dulce</span><span class="dots"></span><strong class="price">$70</strong></li>
+      </ul>
+      <div class="carta__sub">Botella</div>
+      <ul class="carta__items">
+        <li><span class="name">Moët Chandon Petit</span><span class="dots"></span><strong class="price">$1,300</strong></li>
+        <li><span class="name">Moët Chandon Brut Imperial</span><span class="dots"></span><strong class="price">$3,200</strong></li>
+      </ul>
+    </div>
+
+    <div class="carta__col">
+      <h3 class="carta__cat">Cervezas</h3>
+      <ul class="carta__items">
+        <li><span class="name">Tecatita</span><span class="dots"></span><strong class="price">$20</strong></li>
+        <li><span class="name">Tecate media</span><span class="dots"></span><strong class="price">$40</strong></li>
+        <li><span class="name">XX ámbar media</span><span class="dots"></span><strong class="price">$40</strong></li>
+        <li><span class="name">XX lager media</span><span class="dots"></span><strong class="price">$40</strong></li>
+        <li><span class="name">Corona media</span><span class="dots"></span><strong class="price">$40</strong></li>
+        <li><span class="name">Negra Modelo</span><span class="dots"></span><strong class="price">$50</strong></li>
+        <li><span class="name">Heineken 00</span><span class="dots"></span><strong class="price">$40</strong></li>
+        <li><span class="name">Estrella</span><span class="dots"></span><strong class="price">$50</strong></li>
+        <li><span class="name">Ultra</span><span class="dots"></span><strong class="price">$50</strong></li>
+      </ul>
+
+      <h3 class="carta__cat">Caguama</h3>
+      <ul class="carta__items">
+        <li><span class="name">Victoria</span><span class="dots"></span><strong class="price">$95</strong></li>
+        <li><span class="name">XX Lager</span><span class="dots"></span><strong class="price">$85</strong></li>
+        <li class="carta__sep"><span>Promo Caguama</span></li>
+        <li><span class="name">2 caguamas XX Lager</span><span class="dots"></span><strong class="price">$160</strong></li>
+        <li><span class="name">2 caguamas Victoria</span><span class="dots"></span><strong class="price">$180</strong></li>
+      </ul>
+
+      <h3 class="carta__cat">Ron</h3>
+      <div class="carta__scale"><span>Botella</span><span>Copa</span></div>
+      <ul class="carta__items">
+        <li><span class="name">Bacardí blanco</span><span class="dots"></span><span class="prices"><strong>$500</strong><strong>$50</strong></span></li>
+        <li><span class="name">Bacardí añejo</span><span class="dots"></span><span class="prices"><strong>$600</strong><strong>$60</strong></span></li>
+        <li><span class="name">Matusalem blanco</span><span class="dots"></span><span class="prices"><strong>$700</strong><strong>$70</strong></span></li>
+      </ul>
+
+      <h3 class="carta__cat">Brandy</h3>
+      <div class="carta__scale"><span>Botella</span><span>Copa</span></div>
+      <ul class="carta__items">
+        <li><span class="name">Torres 5</span><span class="dots"></span><span class="prices"><strong>$600</strong><strong>$60</strong></span></li>
+        <li><span class="name">Magno</span><span class="dots"></span><span class="prices"><strong>$700</strong><strong>$70</strong></span></li>
+        <li><span class="name">Torres 10 años</span><span class="dots"></span><span class="prices"><strong>$800</strong><strong>$80</strong></span></li>
+      </ul>
+
+      <h3 class="carta__cat">Tequila</h3>
+      <div class="carta__scale"><span>Botella</span><span>Copa</span></div>
+      <ul class="carta__items">
+        <li><span class="name">Campo Azul</span><span class="dots"></span><span class="prices"><strong>$500</strong><strong>$50</strong></span></li>
+        <li><span class="name">Hornitos</span><span class="dots"></span><span class="prices"><strong>$600</strong><strong>$60</strong></span></li>
+        <li><span class="name">Don Julio 70</span><span class="dots"></span><span class="prices"><strong>$1,300</strong><strong>$130</strong></span></li>
+      </ul>
+
+      <h3 class="carta__cat">Vodka</h3>
+      <div class="carta__scale"><span>Botella</span><span>Copa</span></div>
+      <ul class="carta__items">
+        <li><span class="name">Velikaya</span><span class="dots"></span><span class="prices"><strong>$300</strong><strong>$50</strong></span></li>
+        <li><span class="name">Absolut Azul</span><span class="dots"></span><span class="prices"><strong>$700</strong><strong>$70</strong></span></li>
+        <li><span class="name">Smirnoff</span><span class="dots"></span><span class="prices"><strong>$600</strong><strong>$60</strong></span></li>
+      </ul>
+
+      <h3 class="carta__cat">Whisky</h3>
+      <div class="carta__scale"><span>Botella</span><span>Copa</span></div>
+      <ul class="carta__items">
+        <li><span class="name">Black and White</span><span class="dots"></span><span class="prices"><strong>$600</strong><strong>$60</strong></span></li>
+        <li><span class="name">Etiqueta Roja</span><span class="dots"></span><span class="prices"><strong>$700</strong><strong>$70</strong></span></li>
+        <li><span class="name">Buchanan's</span><span class="dots"></span><span class="prices"><strong>$1,300</strong><strong>$130</strong></span></li>
+      </ul>
+    </div>
+  </div>
+  <p class="carta__note">Carta actual de La Divina. Los precios pueden variar sin previo aviso.</p>
+  <div style="text-align:center; margin-top: 2.5rem;">
+    <a href="index.html" class="btn btn--outline"><i class="fa-solid fa-arrow-left"></i> Volver al inicio</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer__inner">
+    <p class="footer__logo"><img src="logo.png" alt="La Divina" class="footer__logo-img"></p>
+    <p>Bar · Botanero · Celebraciones</p>
+    <div class="footer__socials">
+      <a href="https://www.instagram.com/divina_20251?utm_source=qr&amp;stkn=YXV5d2EyMjN0bnF5" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+      <a href="https://wa.me/522214219941" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i></a>
+      <a href="https://www.facebook.com/share/1CJEupVAyJ/" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook-f"></i></a>
+    </div>
+    <p class="footer__copy">© 2026 La Divina. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<!-- FLOTANTES -->
+<div class="floating-actions">
+  <a href="index.html" class="menu-float-btn" aria-label="Volver al inicio"><i class="fa-solid fa-house"></i> Inicio</a>
+  <a class="wa-btn wa-btn--static" href="https://wa.me/522214219941" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
