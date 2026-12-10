@@ -31,15 +31,12 @@ También está publicado con GitHub Pages: https://isaakito.github.io/la-divina-
 
 ## Estructura
 
-```
-la-divina-web/
-├── index.html          # Página principal (hero, galería, ubicación, contacto)
-├── menu.html           # Menú del restaurante
-├── styles.css          # Hoja de estilos principal
-├── script.js           # Navbar, carrusel, lightbox y animaciones
-├── logo.png            # Logotipo
-└── Galeriadivina/      # Imágenes de la galería
-```
+- `index.html`: página principal (hero, galería, ubicación y contacto).
+- `menu.html`: menú del restaurante.
+- `styles.css`: hoja de estilos principal.
+- `script.js`: navbar, carrusel, lightbox y animaciones.
+- `logo.png`: logotipo.
+- `Galeriadivina/`: imágenes de la galería.
 
 ## Cómo ejecutarlo
 
